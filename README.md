@@ -61,9 +61,7 @@ I focus on native mobile porting, low-level runtime optimization, and pushing de
 
 ### GitHub Stats
 
-<div align="center">
-
-![Walid's GitHub Stats](https://github-readme-stats.vercel.app/api?username=WALID1618Y&show_icons=true&theme=radical)
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=WALID1618Y&layout=compact&theme=radical)
-
-</div>
+<p align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=WALID1618Y&theme=github_dark" alt="Walid's GitHub Stats" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=WALID1618Y&theme=github_dark" alt="Top Languages" />
+</p>
